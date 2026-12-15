@@ -1,0 +1,203 @@
+rlune   /   3.8.0   /   15 December 2026
+
+ENGLISH
+Favorites store a local name, widget and clock settings, screen numbers,
+work areas, scale and paths to the active images. Previews are generated
+in memory. Reset and erase also deletes saved setups in this profile.
+
+The GitHub build checks the linked repository for the latest public
+release over HTTPS when the panel opens outside setup and about once
+a day while open in the same process. You can also check manually.
+GitHub receives ordinary connection data such as your IP address and
+the requested repository path. No profile, personal path or photo is
+sent. Only after Update now, rlune contacts GitHub and its delivery
+servers for the versioned ZIP and SHA-256 file. A temporary folder
+beside rlune.exe holds the replacement and previous executable.
+After a confirmed restart the app cleans up this folder. If startup
+is uncertain, a backup can remain there for recovery.
+
+Setup reads the desktop icon visibility setting. The Hide and Show buttons
+change that Windows setting immediately. Cancelling asks Windows to undo
+changes made by the guide. After applying, use Settings to restore the
+icons. You can also right-click the desktop and use View > Show desktop icons.
+No list of desktop files is needed for this check.
+
+To detect Wallpaper Engine, rlune checks local process names and the
+session ID when it starts or refreshes. It repeats the check every five
+seconds in Auto mode, when a live wallpaper is selected or while settings are open. Names are never saved.
+Live mode uses Windows composition or ordinary transparency. The app does
+not receive the rendered desktop frames. The lens can show other windows
+behind your widget, particularly when Always on top is enabled.
+
+rlune works without an account, advertising, analytics or a publisher server.
+The app does not upload your files, profile or playback data. It reads the
+desktop wallpaper to render glass, without recording the screen. Windows
+provides the time, battery state, application list and icons. A music widget
+requests the active media session, including titles, artists, playback position
+and artwork. Controls send playback commands to the player. There is no
+listening history. Photos and titles may be visible during screen sharing.
+
+The app keeps layouts, language, styles, app references and file paths locally
+without app-level encryption. It reads selected photos in place. Applying a
+built-in still saves a JPEG in the profile. Live saves only the scene,
+display number and pause setting for the animation. A previous wallpaper can only
+be restored during the same session if still available. A shortcut launches
+the selected program when clicked. Other apps, Windows, cloud storage and
+network files may use the network under their own privacy terms.
+
+On first use an existing local profile from the portable edition, Orlune 2.x
+or earlier clock and widget apps may be imported. Originals stay in place.
+
+The guide plays Afterglow and effects generated in memory. Mute them
+together with Sound on. During playback with the controls hidden, rlune
+checks active audio session IDs, app IDs and executable names to match
+the player. It reads a peak level from that session or the default output,
+which may include other sounds. No microphone, recordings or stored levels.
+
+Settings > Reset and erase asks you to confirm. It removes this profile's
+layout, backups, preferences, file references and matching startup link.
+The guide
+reopens in English. Your own files, Windows wallpaper, icon visibility
+and other installations stay in place. Built-in wallpapers may remain
+if in use or their status is unclear. If older profiles exist, a blank
+skip-import file prevents automatic reimport. This is ordinary deletion,
+without secure disk wiping.
+
+NEDERLANDS
+Favorieten bewaren lokaal een naam, widget- en klokinstellingen,
+schermnummers, werkgebieden, schaal en paden van de actieve afbeeldingen.
+Voorbeelden blijven in het geheugen. Alles wissen verwijdert de setups.
+
+De GitHub-versie controleert de nieuwste openbare release via HTTPS bij
+het openen van het paneel buiten de intro. Dit gebeurt opnieuw na ongeveer
+een dag als de app en het paneel open blijven. Handmatig zoeken kan ook.
+GitHub ontvangt gewone verbindingsgegevens, zoals je IP-adres en het
+repositorypad. Er worden geen profielen, persoonlijke paden of foto's
+verstuurd. Pas na Update nu haalt rlune de ZIP en het SHA-256-bestand
+op bij GitHub en de downloadservers. De nieuwe en vorige versie staan
+tijdelijk in een map naast rlune.exe. Na een bevestigde herstart ruimt
+rlune de map op. Als de start onzeker is, kan de reservekopie blijven.
+
+De intro kijkt of de pictogrammen op je bureaublad zichtbaar zijn. Verbergen
+en Tonen wijzigen deze Windows-instelling meteen. Bij annuleren vraagt rlune
+Windows om wijzigingen van de intro terug te draaien. Na toepassen kun je
+pictogrammen terugzetten in Instellingen of via rechtsklik op het bureaublad
+en Beeld > Bureaubladpictogrammen weergeven. De controle heeft geen lijst
+van je bestanden nodig.
+
+rlune controleert bij het starten of vernieuwen lokaal procesnamen en
+het sessienummer om Wallpaper Engine te herkennen. In Auto, bij een gekozen
+live achtergrond of bij een open instellingenvenster gebeurt dit om de vijf seconden. Namen worden niet
+opgeslagen. In Live gebruikt de app de Windows-compositor of transparantie.
+rlune ontvangt geen beelden van je scherm. De lens kan andere vensters
+achter de widget tonen, vooral met Altijd op de voorgrond.
+
+rlune werkt zonder account, advertenties, analysefuncties of server van
+de uitgever. De app uploadt geen bestanden, profiel of afspeelgegevens.
+Voor het glas leest de app de bureaubladachtergrond zonder het scherm op te
+nemen. Windows levert de tijd, batterijstatus, applijst en pictogrammen. Een
+muziekwidget vraagt de actieve mediasessie op, met titel, artiest, positie en
+hoes. De knoppen bedienen de speler. De app bewaart geen luistergeschiedenis.
+Bij schermdeling kunnen anderen foto's en titels zien.
+
+De app bewaart indeling, taal, stijlen, appverwijzingen en bestandspaden lokaal
+zonder eigen versleuteling. Je foto's blijven op hun plaats. Een ingebouwde
+vaste achtergrond toepassen slaat een JPG op in het profiel. Voor een
+animatie bewaart rlune alleen het ontwerp, schermnummer en de pauzestand. Herstellen kan tijdens
+dezelfde sessie als het vorige bestand beschikbaar blijft. Klikken op een
+snelkoppeling opent het gekozen programma. Andere apps, Windows, cloudopslag en
+netwerkbestanden kunnen zelf verbinding maken volgens hun eigen voorwaarden.
+
+Bij de eerste start kan de app een bestaand lokaal profiel van de draagbare
+versie, Orlune 2.x of de vroegere klok en widgets overnemen. Het origineel
+blijft staan.
+
+De intro maakt Afterglow en de effecten in het geheugen. Met Geluid aan
+zet je beide uit. Bij afspelen met verborgen knoppen vergelijkt rlune de
+actieve audiosessies, app-ID's en programmanamen om de speler te vinden.
+Het leest het piekniveau van die sessie of van de standaarduitgang.
+Ook andere geluiden kunnen dan meetellen. De app gebruikt geen microfoon,
+maakt geen opname en bewaart de metingen niet.
+
+Instellingen > Alles wissen vraagt eerst om bevestiging. Daarna worden de
+indeling, reservekopieën, voorkeuren, verwijzingen en bijbehorende
+opstartsnelkoppeling van dit profiel gewist. De intro opent in het Engels.
+Je bestanden, Windows-achtergrond, pictogrammen en andere installaties
+blijven intact. Ingebouwde achtergronden kunnen blijven staan als ze
+in gebruik zijn of als de status onzeker is. Bij oudere profielen voorkomt
+een leeg bestand skip-import dat de app ze opnieuw inleest. De gegevens
+worden op de gebruikelijke manier verwijderd, zonder de schijf te overschrijven.
+
+FRANÇAIS
+Les favoris conservent localement un nom, les réglages des widgets et
+de l'horloge, les numéros et zones des écrans, leur échelle et les chemins
+des images. Les aperçus restent en mémoire. La réinitialisation efface
+aussi les bureaux enregistrés dans ce profil.
+
+La version GitHub vérifie la dernière version publique via HTTPS à
+l'ouverture du panneau hors du guide, puis chaque jour environ si le
+panneau reste ouvert dans la même session. Tu peux aussi vérifier
+manuellement. GitHub reçoit les données de connexion comme ton adresse IP
+et le chemin du dépôt. Aucun profil, chemin personnel ou cliché n'est envoyé.
+Après un clic sur Mettre à jour, rlune récupère le ZIP et le fichier
+SHA-256 auprès de GitHub et de ses serveurs de distribution. Un dossier
+temporaire près de rlune.exe contient la nouvelle et l’ancienne version.
+Après confirmation du redémarrage, rlune nettoie ce dossier. Si le
+démarrage reste incertain, la sauvegarde peut être conservée.
+
+Le guide vérifie la visibilité des icônes du bureau. Masquer et Afficher
+changent immédiatement ce réglage de Windows. En cas d'annulation, rlune
+demande à Windows d'annuler les changements du guide. Après validation, utilise
+Réglages ou fais un clic droit sur le bureau puis sélectionne Affichage >
+Afficher les éléments du Bureau. Le contrôle ne demande pas la liste des fichiers.
+
+Au démarrage et lors des actualisations, rlune vérifie localement les
+noms de processus et la session pour détecter Wallpaper Engine. En mode
+Auto, avec un fond animé sélectionné ou lorsque les réglages sont ouverts, la vérification a lieu toutes
+les cinq secondes. Les noms ne sont pas conservés. Le mode Animé utilise
+le compositeur Windows ou la transparence. rlune ne reçoit aucune
+capture du bureau. La lentille peut laisser apparaître des fenêtres
+derrière le widget, surtout si celui-ci reste au premier plan.
+
+rlune fonctionne sans compte, publicité, analyse d'usage ni serveur de
+l'éditeur. L'application ne transmet pas tes fichiers, ton profil ni tes
+données de lecture à l'éditeur. Elle lit le fond d'écran pour simuler le
+verre, sans enregistrer l'écran. Windows fournit l'heure, l'état de la batterie,
+la liste des applications et les icônes. Le widget musical demande la session
+multimédia active avec titre, artiste, position et pochette. Les commandes
+pilotent le lecteur. Aucun historique d'écoute n'est conservé. Les photos et
+titres peuvent être visibles lors d'un partage d'écran.
+
+Les réglages, la langue, les styles, les références aux applications et les
+chemins sont enregistrés localement sans chiffrement par l'application.
+Tes photos restent à leur emplacement. Appliquer un fond fixe intégré enregistre
+un JPEG dans le profil. Pour un fond animé, seuls le choix du modèle,
+le numéro d’écran et la pause sont enregistrés. Le fond précédent peut être restauré pendant la même
+session si son fichier reste accessible. Cliquer sur un raccourci lance le
+programme choisi. Windows, les autres applications, les services cloud et les
+fichiers distants peuvent utiliser le réseau selon leurs propres conditions.
+
+Au premier lancement, un profil local de la version portable, d'Orlune 2.x ou
+des anciens outils peut être importé. Les originaux restent en place.
+
+Le guide génère Afterglow et les sons en mémoire. Utilise Son activé pour
+les couper. Quand les commandes sont masquées pendant la lecture, rlune
+compare les sessions audio actives, les identifiants des applications
+et les noms des exécutables pour retrouver le lecteur. Il lit le niveau
+de crête de cette session ou de la sortie par défaut, qui peut inclure
+d'autres sons. Aucun micro, enregistrement ou historique des niveaux.
+
+Réglages > Effacer les données demande confirmation. Cette option efface
+la disposition, les sauvegardes, les préférences, les références et le
+raccourci de démarrage de ce profil. Le guide reprend en anglais.
+Tes fichiers, le fond Windows, la visibilité des icônes et les autres
+installations restent intacts. Les fonds intégrés utilisés ou de statut
+incertain peuvent rester. En présence d'anciens profils, un fichier vide
+skip-import empêche leur réimportation automatique. La suppression est
+ordinaire et ne comprend pas de réécriture sécurisée du disque.
+
+PROFILE   /   PROFIEL   /   PROFIL
+Portable        %LOCALAPPDATA%\rlune
+3.1 - 3.8       layout31.dat
+3.0             layout.dat
+3.7 - 3.8       desk1.dat ... desk6.dat, desk.tmp (temporary)
