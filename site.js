@@ -55,7 +55,7 @@ function clock(){
  $('#date').dateTime=now.toISOString();
  label($('#clock'),time+' · '+t.change);
  const sprite=sheets[face];
- if(!sprite.src){sprite.onload=clock;sprite.src='assets/clock'+face+'.webp';return}
+ if(!sprite.src){sprite.onload=clock;sprite.src='clock'+face+'.webp';return}
  if(!sprite.naturalWidth||painted===time+face)return;
  const ids=[...time].map(c=>c===':'?10:Number(c)),w=widths[face],gap=face===1?32:22;
  canvas.width=ids.reduce((x,k)=>x+w[k],0)+gap*4+26;
@@ -77,7 +77,7 @@ function wallpaper(){
  motion.hidden=!live;
  const run=live&&animate&&!document.hidden&&onScreen;
  if(run){
-  if(!video.src)video.src='assets/obsidian.mp4';
+  if(!video.src)video.src='obsidian.mp4';
   video.play().catch(e=>{if(e.name!=='AbortError'){animate=false;motion.hidden=video.error!==null;playback(motion,false,' · '+t.motion)}});
  }else video.pause();
  video.style.opacity=live&&video.readyState>=2?1:0;
@@ -90,12 +90,12 @@ reduced.addEventListener('change',()=>{animate=!reduced.matches; wallpaper()});
 new IntersectionObserver(([entry])=>{onScreen=entry.isIntersecting;wallpaper()}).observe(scene);
 for(const name of walls){
  const btn=document.createElement('button'),img=new Image();
- img.src='assets/swatch-'+name+'.webp';img.alt='';btn.append(img);
+ img.src='swatch-'+name+'.webp';img.alt='';btn.append(img);
  btn.setAttribute('aria-pressed',String(name===wall));label(btn,name);
  btn.onclick=()=>{
   if(wall===name)return;
   wall=name;document.documentElement.dataset.wall=name;
-  $('.paper').src='assets/'+name+'.webp';$('#wallname').textContent=name;
+  $('.paper').src=''+name+'.webp';$('#wallname').textContent=name;
   for(const b of all('#choices button'))b.setAttribute('aria-pressed',String(b===btn));
   wallpaper();
   if(!reduced.matches)scene.animate([{opacity:.42},{opacity:1}],{duration:500,easing:'ease-out'});
@@ -108,7 +108,7 @@ function feature(index){
  tab=index;
  const buttons=all('#tabs button');
  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
- $('#screen').src='assets/'+shots[index]+'.webp';
+ $('#screen').src=''+shots[index]+'.webp';
  $('#screen').alt=buttons[index].textContent+' · rlune';
  $('#info').textContent=t.info[index];
 }
@@ -125,7 +125,7 @@ function sync(){
  if(!film.open)return;
  const part=Math.min(2,Math.floor(ratio*3)),progress=ratio*3-part;
  if(previous!==part){
-  previous=part;shot.src='assets/'+shots[part]+'.webp';
+  previous=part;shot.src=''+shots[part]+'.webp';
   shot.style.setProperty('--origin',part===0?'23% 60%':'80% 47%');
   $('#caption').textContent=all('#tabs button')[part].textContent;
  }

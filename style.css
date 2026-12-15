@@ -1,6 +1,6 @@
-@font-face{font-family:Inter;src:url(assets/Inter_400Regular.woff);font-display:swap}
-@font-face{font-family:Inter;src:url(assets/Inter_700Bold.woff);font-weight:700;font-display:swap}
-@font-face{font-family:Bodoni;src:url(assets/BodoniModa_400Regular_Italic.woff);font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(Inter_400Regular.woff);font-display:swap}
+@font-face{font-family:Inter;src:url(Inter_700Bold.woff);font-weight:700;font-display:swap}
+@font-face{font-family:Bodoni;src:url(BodoniModa_400Regular_Italic.woff);font-style:italic;font-display:swap}
 *{box-sizing:border-box}
 :root{color-scheme:dark;scroll-behavior:smooth;--grey:#b0b0b6;--line:#ffffff24;--side:max(6.7vw,(100vw - 1530px)/2)}
 html,body{margin:0;background:#050505;color:#fafafa;font:16px Inter,Arial,sans-serif;letter-spacing:-.02em}

@@ -10,15 +10,15 @@
 <meta name="description" content="Make your Windows 11 desktop your own with a glass clock, floating widgets and live wallpapers. Try rlune in your browser and find the Windows download.">
 <meta property="og:title" content="rlune — Your desktop, reimagined.">
 <meta property="og:description" content="Glass clocks, widgets and live wallpapers for Windows 11.">
-<meta property="og:image" content="https://i-xln.github.io/rlune-/assets/banner.png">
+<meta property="og:image" content="https://i-xln.github.io/rlune-/banner.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/favicon.ico">
-<link rel="preload" href="assets/Inter_400Regular.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="assets/BodoniModa_400Regular_Italic.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="assets/Obsidian.webp" as="image">
-<link rel="stylesheet" href="style.css">
-<script defer src="release.js"></script><script defer src="site.js"></script>
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="Inter_400Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="BodoniModa_400Regular_Italic.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="Obsidian.webp" as="image">
+<link rel="stylesheet" href="style.css?v=flat1">
+<script defer src="release.js"></script><script defer src="site.js?v=flat1"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -35,7 +35,7 @@
 <main>
 <section id="top" class="hero">
 <header class="wrap">
-<a href="#top" class="logo"><img src="assets/moon.png" width="44" height="44" alt="">rlune</a>
+<a href="#top" class="logo"><img src="moon.png" width="44" height="44" alt="">rlune</a>
 <nav><a href="#top" data-t="overview">Overview</a><a href="#features" data-t="features">Features</a><a href="#faq">FAQ</a></nav>
 <div class="utility"><label><svg><use href="#world"/></svg><select id="lang" aria-label="Language"><option value="en">EN</option><option value="nl">NL</option><option value="fr">FR</option></select><svg><use href="#chev"/></svg></label>
 <a class="gh" href="https://github.com/I-xln/rlune-" aria-label="GitHub"><svg><use href="#git"/></svg><span>GitHub</span></a></div>
@@ -48,11 +48,11 @@
 <button id="watch"><i><svg><use href="#play"/></svg></i><span data-t="watch">Watch preview</span></button></div>
 </div>
 <div class="experience">
-<div class="scene"><img class="paper" src="assets/Obsidian.webp" alt="" fetchpriority="high"><video playsinline muted preload="none" loop poster="assets/Obsidian.webp" aria-hidden="true"></video></div>
+<div class="scene"><img class="paper" src="Obsidian.webp" alt="" fetchpriority="high"><video playsinline muted preload="none" loop poster="Obsidian.webp" aria-hidden="true"></video></div>
 <div class="desktop">
 <button id="clock"><time id="date"></time><canvas width="840" height="448" aria-hidden="true"></canvas></button>
 <div class="player">
-<img src="assets/cover.webp" width="52" height="52" alt="">
+<img src="cover.webp" width="52" height="52" alt="">
 <div><strong>Afterglow</strong><small>rlune</small></div>
 <button id="back"><svg><use href="#skip"/></svg></button><button id="audio"><svg><use href="#play"/></svg></button><button id="next"><svg><use href="#skip"/></svg></button>
 <input type="range" min="0" max="1000" value="0" id="progress"></div>
@@ -71,18 +71,18 @@
 <button aria-pressed="true" data-t="clock">Clock & widgets</button><button aria-pressed="false" data-t="walls">Wallpapers</button><button aria-pressed="false" data-t="fav">Favorites</button>
 </div>
 <p id="info" aria-live="polite"></p>
-<img id="screen" src="assets/Desktop.webp" loading="lazy" width="1600" height="900" alt="rlune desktop">
+<img id="screen" src="Desktop.webp" loading="lazy" width="1600" height="900" alt="rlune desktop">
 </section>
 <section class="wrap faq" id="faq">
 <h2>FAQ</h2>
 <div id="questions"></div>
 </section>
-<section class="wrap get"><div class="logo"><img src="assets/moon.png" alt="">rlune</div><button data-download class="primary"><svg><use href="#windows"/></svg><span data-t="get">Get rlune</span></button></section>
+<section class="wrap get"><div class="logo"><img src="moon.png" alt="">rlune</div><button data-download class="primary"><svg><use href="#windows"/></svg><span data-t="get">Get rlune</span></button></section>
 </main>
-<footer class="wrap"><a href="https://github.com/I-xln/rlune-/issues" data-t="help">Support</a><a href="assets/privacy.txt" data-t="privacy">App privacy</a><a href="assets/fonts.txt" data-t="fonts">Fonts</a><a href="https://github.com/I-xln/rlune-">GitHub</a></footer>
+<footer class="wrap"><a href="https://github.com/I-xln/rlune-/issues" data-t="help">Support</a><a href="privacy.txt" data-t="privacy">App privacy</a><a href="fonts.txt" data-t="fonts">Fonts</a><a href="https://github.com/I-xln/rlune-">GitHub</a></footer>
 <dialog id="download" aria-labelledby="dlTitle">
 <button class="close"><svg><use href="#close"/></svg></button>
-<img class="icon" src="assets/moon.png" width="64" height="64" alt="">
+<img class="icon" src="moon.png" width="64" height="64" alt="">
 <h2 id="dlTitle" data-t="get">Get rlune</h2><small>Windows 11 &nbsp;·&nbsp; x64 &nbsp;·&nbsp; ZIP</small>
 <p id="status" role="status"></p>
 <a class="primary" id="file" hidden></a>
@@ -92,8 +92,8 @@
 <input hidden id="url" readonly aria-label="URL">
 </dialog>
 <dialog id="film" aria-labelledby="caption"><button class="close"><svg><use href="#close"/></svg></button>
-<div id="filmshot"><img alt="" src="assets/Desktop.webp" loading="lazy"></div>
+<div id="filmshot"><img alt="" src="Desktop.webp" loading="lazy"></div>
 <div class="playbar"><button id="playfilm"><svg><use href="#pause"/></svg></button><span id="caption"></span><input type="range" min="0" max="1000" step="1" value="0"><small>0:00</small></div></dialog>
-<audio id="theme" src="assets/afterglow.mp3" preload="none"></audio>
+<audio id="theme" src="afterglow.mp3" preload="none"></audio>
 <noscript><a href="https://github.com/I-xln/rlune-/releases">rlune · GitHub Releases</a></noscript>
 </body></html>
