@@ -1,16 +1,16 @@
-![rlune silver wordmark on black glass](docs/assets/banner.png)
+![rlune silver wordmark on black glass](banner.png)
 
 # rlune for Windows 11
 
 Build a desktop around your clock, your photos and the music playing right now. Arrange your widgets, choose how much of the wallpaper comes through the Luma Glass effect and save up to six setups.
 
-**[Try rlune in your browser](https://i-xln.github.io/rlune-/)** · **[Windows downloads and release notes](https://github.com/I-xln/rlune-/releases)** · [Privacy](docs/assets/privacy.txt) · [Report a problem](https://github.com/I-xln/rlune-/issues)
+**[Try rlune in your browser](https://i-xln.github.io/rlune-/)** · **[Windows downloads and release notes](https://github.com/I-xln/rlune-/releases)** · [Privacy](privacy.txt) · [Report a problem](https://github.com/I-xln/rlune-/issues)
 
 > **Windows 11 x64** · Portable app · English, Nederlands, Français
 >
 > Look under **Releases → Assets** for the Windows download. If the list is empty, the first build is still in testing. The “Source code” archives contain the project page.
 
-![A glass clock, music, photos and the clock editor on an example Windows desktop](docs/assets/Desktop.webp)
+![A glass clock, music, photos and the clock editor on an example Windows desktop](Desktop.webp)
 
 ## Make it yours
 
@@ -19,7 +19,7 @@ Build a desktop around your clock, your photos and the music playing right now. 
 - **Wallpapers** — Try Obsidian Live, choose another built-in design or bring your own image.
 - **Favorites** — Save the current wallpaper, clock and widget layout together. You can change the language or accent without changing your saved setups.
 
-![The Favorites gallery with example layouts](docs/assets/Favorites.webp)
+![The Favorites gallery with example layouts](Favorites.webp)
 
 *Images use the app renderer with example layouts and media.*
 
@@ -45,7 +45,7 @@ Built-in live wallpapers run while rlune is open and desktop icons are hidden. P
 
 ## Remove rlune
 
-Restore the desktop icons and choose a different Windows wallpaper if desired. Disable **Start with Windows**. To delete your local settings and favorites, use **Settings → Reset and erase** and confirm before quitting. Skip that step to keep your setups. Quit from the tray and remove the extracted app folder. See the [privacy notes](docs/assets/privacy.txt) for details about files that can remain in use.
+Restore the desktop icons and choose a different Windows wallpaper if desired. Disable **Start with Windows**. To delete your local settings and favorites, use **Settings → Reset and erase** and confirm before quitting. Skip that step to keep your setups. Quit from the tray and remove the extracted app folder. See the [privacy notes](privacy.txt) for details about files that can remain in use.
 
 ## Get support
 
